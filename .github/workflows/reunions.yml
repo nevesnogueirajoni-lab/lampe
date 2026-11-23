@@ -1,0 +1,48 @@
+name: Programme des réunions
+
+# Lit wol.jw.org et range le résultat dans data/reunions.json.
+# La tâche planifiée de Claude (dimanche et mercredi, 18 h 23) le recopie ensuite dans Lampe.
+on:
+  schedule:
+    - cron: "47 14 * * 0,3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reunions
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install beautifulsoup4 lxml
+      - name: Lire wol.jw.org
+        run: |
+          CONNU=$(python3 - <<'PY'
+          import json
+          try:
+              w = json.load(open("data/reunions.json", encoding="utf-8"))["w"]
+          except Exception:
+              w = {}
+          print(",".join(k for k, v in w.items() if all(x in v for x in ("vm", "tgd", "pv"))))
+          PY
+          )
+          python3 tools/maj_reunions.py 20 --connu "$CONNU" > /tmp/neuf.json
+          cat /tmp/neuf.json
+          python3 tools/robot_reunions.py /tmp/neuf.json
+      - name: Enregistrer
+        run: |
+          git config user.name "lampe-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reunions.json
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "Programme des réunions : mise à jour automatique"
+          git push
