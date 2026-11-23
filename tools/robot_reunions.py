@@ -39,6 +39,7 @@ sortie = {
     "w": {k: w[k] for k in sorted(w, key=cle)},
     "erreurs": neuf.get("erreurs", []),
 }
+os.makedirs(os.path.dirname(DEST), exist_ok=True)
 with open(DEST, "w", encoding="utf-8") as f:
     json.dump(sortie, f, ensure_ascii=False, indent=1)
     f.write("\n")
