@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03",
+ "maj": "2026-12-10",
  "source": "wol.jw.org",
  "w": {
   "2026-48": {
@@ -1823,6 +1823,92 @@
     "Que diriez-vous ?",
     "Discours",
     "Nous glorifions le nom de Dieu"
+   ]
+  },
+  "2027-16": {
+   "d": "19-25 avril",
+   "tg": "Cherche des occasions de féliciter les autres",
+   "tgd": "2027285",
+   "tgp": 20,
+   "tgh": [
+    [
+     "Que signifie féliciter ?",
+     3
+    ],
+    [
+     "Pourquoi féliciter les autres ?",
+     5
+    ],
+    [
+     "Comment féliciter les autres ?",
+     8
+    ],
+    [
+     "Qui a besoin d’être félicité ?",
+     15
+    ]
+   ],
+   "vm": "202027088",
+   "b": 26,
+   "c": [
+    37
+   ],
+   "j": "Deux morceaux de bois n’en feraient plus qu’un",
+   "pv": [
+    [
+     1,
+     "Deux morceaux de bois n’en feraient plus qu’un",
+     10,
+     "À l’aide de deux morceaux de bois, Ézéchiel a montré ce que deviendraient Éphraïm et Juda (Éz 3"
+    ],
+    [
+     2,
+     "Perles spirituelles",
+     10,
+     "Éz 37:5, 6 : Comment cette prophétie s’est-elle réalisée dans le cas de l’Israël spirituel ? (r"
+    ],
+    [
+     3,
+     "Lecture de la Bible",
+     4,
+     "Éz 37:1-10 (th leçon 2)."
+    ],
+    [
+     4,
+     "Engage la conversation",
+     4,
+     "DE MAISON EN MAISON. Propose un cours biblique à quelqu’un qui montre de l’intérêt (lmd leçon 1"
+    ],
+    [
+     5,
+     "Engage la conversation",
+     3,
+     "DE MAISON EN MAISON. Communique une vérité biblique. Tu peux par exemple en choisir une listée "
+    ],
+    [
+     6,
+     "Explique tes croyances",
+     5,
+     "Discours. ijwbv article 32. Thème : Quelle est la signification de Jean 15:13 ? (th leçon 13)."
+    ],
+    [
+     7,
+     "Le Collège central préserve l’unité (partie 2)",
+     15,
+     ". Discussion. Montrer la VIDÉO. Demander ensuite à l’assistance : Qu’est-ce qui vous touche dan"
+    ],
+    [
+     8,
+     "Étude biblique de l’assemblée",
+     30,
+     "wcg chap. 34."
+    ]
+   ],
+   "p": [
+    "Engage la conversation",
+    "Engage la conversation",
+    "Explique tes croyances",
+    "Le Collège central préserve l’unité (partie 2)"
    ]
   }
  },
